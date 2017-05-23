@@ -1,4 +1,3 @@
-## Work with Us
 ### Access to project
 In order to have access to the issues and project workflow, you have to send us your GitHub account information (email or username).
 If you don't not have one, you can create one here : https://github.com/join 
