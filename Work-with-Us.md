@@ -1,10 +1,7 @@
-### Access to project
-In order to have access to the issues and project workflow, you have to send us your GitHub account information (email or username). If you don't not have one, you can create a free account here: https://github.com/join 
+Our Company Ltd.  is working with GitHub - a web-based project development tool with several collaboration features such as bug tracking, feature requests, task management, version controlled repositories and explanatory wikis for optimised workflow and communication between the involved parties.
 
+All project briefings, decisions, changes, designs etc. will be kept in one place accessible for all team collaborators at any given time. For each collaboration we ask our partners (and their coworkers) to join us by creating a free GitHub Account here: https://github.com/join. To get started we need your GitHub account details (email or username).
 
-> get help signing up:  
-https://help.github.com/articles/signing-up-for-a-new-github-account/
+After we receive your account information (email or username) you will be added to the project as a collaborator. You will then have access to all project relevant information with the ability to comment, clarify, question the issues at hand.
 
-
-As soon as we get your username we will  add you as a collaborator to your project.
-From then on you will have access to the code, the project workflow. You will also be able to create and be assigned to issues.
+We look forward to working **with** you!
