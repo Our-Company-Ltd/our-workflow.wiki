@@ -1,1 +1,1 @@
-Welcome to the our-workflow wiki!
+Workflow Guidelines
