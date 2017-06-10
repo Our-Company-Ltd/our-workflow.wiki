@@ -111,8 +111,7 @@ How will rollover styles react on touch devices? **buttons, links, images etc.**
 ### User experience
 ````
 Example:
-   login button on screen => layout for the login form, forgot password, error messages....
-
-   What if the screen is touch (no rollovers)
+   if there is a login button on screen, we need then layouts for
+   the login form, forgot password, error messages....
 
 ````
