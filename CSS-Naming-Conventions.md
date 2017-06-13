@@ -25,7 +25,7 @@ The "Body Block" is implicit :
 
 `.body__container` => `.container`
 
-the typeface related styles are applied directly on the tags : 
+the typeface related styles are applied directly on the tags when they are common or normalisation styles : 
 
 ```css
 h1 {
