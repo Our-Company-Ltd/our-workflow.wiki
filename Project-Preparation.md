@@ -54,14 +54,22 @@ from which all other FontSizes will be multiplied.
 ```` css
 Example: 
 
-   768 → 1024px
-   Base FontSize = 8px
-
-   1025 → 1280px
+   Layout A
+   0px → 768px
    Base FontSize = 12px
 
-   1281 → 1600px
+   Layout B
+   769px → 1024px
+   Base FontSize = 24px
+
+   Layout C
+   1025px → 1200px
+   Base FontSize = 18px
+
+   Layout D
+   above 1200px
    Base FontSize = 22px
+   
 ````
 
 ### Font Styles
