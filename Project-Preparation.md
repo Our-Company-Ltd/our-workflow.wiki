@@ -60,7 +60,7 @@ Example:
 
    Layout B
    769px → 1024px
-   Base FontSize = 24px
+   Base FontSize = 14px
 
    Layout C
    1025px → 1200px
