@@ -1,6 +1,6 @@
 ## Preparation
 The project has to be **prepared to a maximum**, all aspects and pages have to be thought and discussed before implementation. 
-> A guide for the preparation of the project is available [here](https://github.com/Our-Company-Ltd/our-workflow/wiki/1.-Project-Preparation). 
+> A guide for the preparation of the project is available [here](https://github.com/Our-Company-Ltd/our-workflow/wiki/Project-Preparation). 
 
 ## Files
 Each project should have 2 files:
