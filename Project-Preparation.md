@@ -1,5 +1,3 @@
-# Project Preparation
-
 ### Responsive Breakpoints
 The responsive breakpoints define at which screen width/height and orientation the layout of your website will change. It's **not the platform or device** which is relevant here but **the size of the browser window** in pixels.
 ````
