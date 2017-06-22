@@ -1,6 +1,7 @@
+# Project Preparation
+
 ### Responsive Breakpoints
-The responsive breakpoints define at which screen width/height and orientation the layout of your website will change.  
-It's **not the platform or device** which is relevant here but **the size of the browser window** in pixels.
+The responsive breakpoints define at which screen width/height and orientation the layout of your website will change. It's **not the platform or device** which is relevant here but **the size of the browser window** in pixels.
 ````
 Example:
 
@@ -55,22 +56,14 @@ from which all other FontSizes will be multiplied.
 ```` css
 Example: 
 
-   Layout A
-   0px → 768px
+   768 → 1024px
+   Base FontSize = 8px
+
+   1025 → 1280px
    Base FontSize = 12px
 
-   Layout B
-   769px → 1024px
-   Base FontSize = 14px
-
-   Layout C
-   1025px → 1200px
-   Base FontSize = 18px
-
-   Layout D
-   above 1200px
+   1281 → 1600px
    Base FontSize = 22px
-   
 ````
 
 ### Font Styles
@@ -105,6 +98,8 @@ All vector based monochrome icons such as **logos, social media icons, arrows, c
 - IconFont.tff (Windows)
 
 ### Cursors
+The cursor can be replaced by an image (arrow etc.) and can have a maximum size of **32 x 32px**
+format can be **.png .gif .jpg or .svg** (depending on browser compatability)
 
 ### Favicon
 Favicons are images associated with your website and can be generated here: www.favicon-generator.org
@@ -113,14 +108,22 @@ Favicons are images associated with your website and can be generated here: www.
 ### Image Quality
 In general images should be prepared as big as possible in pixel size but as light as possible in terms of memory size (KB's). The format can be **.png, .jpg, .gif or .svg**
 
-
 ### Touch Screens
 How will rollover styles react on touch devices? **buttons, links, images etc.**
 
 ### User experience
 ````
 Example:
-   if there is a login button on screen, we need then layouts for
-   the login form, forgot password, error messages....
+   login button on screen => layout for the login form, forgot password, error messages....
+
+   What if the screen is touch (no rollovers)
 
 ````
+
+### Forms
+For Forms (Contact, Application etc.) we need all fields and buttons to be specified.
+In addition we need to know what happens after click on 'send' including **recepients email address, success and error messages**.
+Also a valid SMTP server with **username and password** is required.
+
+### Browser compatability
+Our standard service includes the current browsers (Chrome, FireFox, Safari and Edge) plus 2 versions of backwards compatability. Further backwards compatability specifically needs to be asked for by the client.
