@@ -1,3 +1,5 @@
+# Project Preparation
+
 ### Responsive Breakpoints
 The responsive breakpoints define at which screen width/height and orientation the layout of your website will change. It's **not the platform or device** which is relevant here but **the size of the browser window** in pixels.
 ````
@@ -90,7 +92,7 @@ Example:
 ````
 
 ### IconFonts
-All vector based monochrome icons such as **logos, social media icons, arrows, close or menu buttons** in the website can be embedded in an own font. In order to create this font the icons need to be saved **size relative to eachother** as sepparate .svg files. The icons also need to be converted to 'compound paths' in Illustrator. From these .svg files the icon font files will be generated.  
+All vector based monochrome icons such as **logos, social media icons, arrows, close or menu buttons** in the website can be embedded in an own font. In order to create this font the icons need to be saved **size relative to eachother** as sepparate .svg files. The icons also need to be converted to 'compound paths' in Illustrator. From these .svg files the custom icon font files can be generated. We usually do it here: www.fontello.com
 - IconFont.woff
 - IconFont.woff2 
 - IconFont.tff (Windows)
@@ -124,4 +126,4 @@ In addition we need to know what happens after click on 'send' including **recep
 Also a valid SMTP server with **username and password** is required.
 
 ### Browser compatability
-Our standard service includes the current browsers (Chrome, FireFox, Safari and Edge) plus 2 versions of backwards compatability. Further backwards compatability specifically needs to be asked for by the client.
+Our standard service ensures compatibility with all major browsers across all major operating systems covering 96% of all browsers in use worldwide. Get more information about browser usage [here](https://www.w3schools.com/Browsers/default.asp) & [here](http://caniuse.com/usage-table). Further backward compatibility specifically needs to be asked for by the client.
