@@ -21,9 +21,9 @@ We never define specific style using semantics except if we can assure that the 
 }
 ```
 
-The "Body Block" is implicit : 
+The "Body Block" is not implicit : all classes without element notation are blocks ! (no ".container")
 
-`.body__container` => `.container`
+`.container` => `.body__container`
 
 the typeface related styles are applied directly on the tags when they are common or normalisation styles : 
 
