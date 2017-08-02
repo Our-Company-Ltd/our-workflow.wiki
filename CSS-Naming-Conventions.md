@@ -1,7 +1,7 @@
 We use the BEM methodology mixed with a component organisation.
 Each BEM block is a component. 
 Each component can have different implementation depending on the responsive.
-The responsive steps are defined in a JSON file `components.config.json` used by a node script to prepare the required components files.
+The responsive steps are defined in a JSON file `components.config.json` used by a nodeJS script to prepare the required components files.
 
 BEM naming : 
 ```css
